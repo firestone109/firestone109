@@ -12,7 +12,7 @@
 
 ## 🚀 Chi sono
 
-- 🎓 Studente all'ultimo anno di **Informatica all'Università degli Studi di Padova**
+- 🎓 Studente al terzo anno di **Informatica all'Università degli Studi di Padova**
 - 🌐 Founder di **[Online Nation](https://onlinenation.it)**
 - 📍 Provincia di Padova, Italia
 
