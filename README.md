@@ -64,7 +64,7 @@
 
 ### Linguaggi
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,go,ruby,html,css,dotnet&perline=11" alt="Linguaggi" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,go,ruby,html,css&perline=11" alt="Linguaggi" />
 </p>
 
 ### Desktop & GUI
